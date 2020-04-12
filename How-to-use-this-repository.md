@@ -10,4 +10,7 @@ Well, this music bot needs a lavalink server to work. And now, we gonna setup th
 ![](https://cdn.discordapp.com/attachments/545918650524237824/698785135553806416/unknown.png)
 ![](https://cdn.discordapp.com/attachments/545918650524237824/698786813040525353/unknown.png)
 
-*isn't done yet :/
+> You can change the `port` and `password`, but I don't think you need to change the `address` (let it be 0.0.0.0).
+![](https://cdn.discordapp.com/attachments/545918650524237824/698804550697746462/unknown.png)
+
+*isn't done yet. I'm already writing :/
